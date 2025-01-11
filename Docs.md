@@ -1,6 +1,6 @@
 # Documentation
 
-## ![landing page](https://github.com/benedikt-weyer/datahub-ai/blob/46-documentation/doc/pictures/landingpage.png)
+## ![landing page](https://github.com/benedikt-weyer/datahub-ai/blob/46-documentation/doc/pictures/landing_page.png)
 
 This is a combination of a [Data Hub](https://github.com/datasnack/datahub) instance and a Chat-Bot powered by an LLM for interaction.
 
@@ -111,7 +111,7 @@ You can manage this by using this interface under [Data Description](http://loca
 
 You can either import prepared table descriptions or write them, better them yourself. To import and existing one click on [Choose File/Datei Auswählen]() and select the json-file:
 
-![select import](https://github.com/benedikt-weyer/datahub-ai/blob/46-documentation/doc/pictures/select%20import.png)
+![select import](https://github.com/benedikt-weyer/datahub-ai/blob/46-documentation/doc/pictures/select_import.png)
 
 After selecting the json-file, you will return to the page , now press on [Import Descriptions]()
 
