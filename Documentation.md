@@ -53,8 +53,11 @@ Go to [Ollama Website](https://ollama.com/download) and download for your operat
 
 After the installation is complete go to the
 
-After that you can download and install the required model
-with the following command: `$ docker compose exec ollama ollama pull dolphin-llama3:latest`
+After that you can download and install the required models
+with the following commands: 
+`$ docker compose exec ollama ollama pull mxbai-embed-large:latest`
+`$ docker compose exec ollama ollama pull deepseek-r1:8b`
+`$ docker compose exec ollama ollama pull gemma2:9b`
 
 ### [dev] Creating a Virtual Environment
 
