@@ -1,4 +1,4 @@
-## ![landing page](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/landing_page.png)
+## ![landing page](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/landing_page.png)
 
 This is a combination of a [Data Hub](https://github.com/datasnack/datahub) instance and a Chat-Bot powered by an LLM for interaction.
 
@@ -80,7 +80,7 @@ After the process is complete you can now use the AI Chat in the Datahub interfa
 
 The interface is avaliable under [AI Chat](http://localhost:8000/ai-chat).
 
-![ai chat](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/ai_chat.png)
+![ai chat](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/ai_chat.png)
 
 You can enter your prompt into the text box and send it to the AI and get information about the data.
 
@@ -92,7 +92,7 @@ Verbose Mode provides more detailed overview of what happens inside the AI after
 
 Currently, the AI depends on manually entered descriptions about the tables in the database. These are called active tables.
 
-![data desc](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/data_desc.png)
+![data desc](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/data_desc.png)
 
 You can manage this by using this interface under [Data Description](http://localhost:8000/data-description/).
 
@@ -100,23 +100,26 @@ You can manage this by using this interface under [Data Description](http://loca
 
 You can either import prepared table descriptions or write them, better them yourself. To import and existing one click on [Choose File/Datei Auswählen]() and select the json-file:
 
-![select import](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/select_import.png)
+![select import](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/select_import.png)
 
 After selecting the json-file, you will return to the page , now press on [Import Descriptions]()
 
-![import desc](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/import_desc.png)
+![import desc](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/import_desc.png)
 
 This will load the descriptions into the database.
 
 After that your data descriptions should look something like this :
 
-![active tables](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/active_tables.png)
+![active tables](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/active_tables.png)
 
 ---
 
 ## Architechture and Design
 
 We decided to seperate our components by responsibility, each component is simultaneosly their own docker container.
+
+The RAG-Pipeline is designed as following:
+![active tables](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/Custom_RAG_Architecture_v2.drawio.png)
 
 Here, roles and responsibilities of each component:
 
@@ -126,7 +129,7 @@ Here, roles and responsibilities of each component:
 -   **Ollama:** Hosts the LLM's (Large Language Models) and their embeddings.
 -   **Datahub-AI:** Main Component that is developed by us. Manages the AI and the active tables as well as offers a REST-like API to communicate with AI and handle the table descriptions.
 
-![architechture picture](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/uml.svg)
+![architechture picture](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/uml.svg)
 
 ### Choosing a Large Language Model
 
