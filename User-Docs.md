@@ -45,18 +45,18 @@ Run the following command from the root of the repository:
 
     $ docker compose exec datahub python manage.py restore ./data/<downloaded *.dump file>
 
-### [dev] Installing Ollama
+### Installing LLM Models
 
-Go to [Ollama Website](https://ollama.com/download) and download for your operating system.
-
-After the installation is complete go to the
-
-After that you can download and install the required models
+After the docker containers are running you can install the required models
 with the following commands:
 
     $ docker compose exec ollama ollama pull mxbai-embed-large:latest
     $ docker compose exec ollama ollama pull deepseek-r1:8b
     $ docker compose exec ollama ollama pull gemma2:9b
+
+**Recomended:**
+To run the LLMs on the GPU please take the steps mentioned in the official [Ollama Docker Documentation](https://hub.docker.com/r/ollama/ollama) and modify the docker-compose.yaml in the root directory of the project.
+
 
 ### Creating a Django-Superuser (optional)
 
