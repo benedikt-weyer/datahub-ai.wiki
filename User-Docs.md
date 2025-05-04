@@ -1,5 +1,3 @@
-# Documentation
-
 ## ![landing page](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/landing_page.png)
 
 This is a combination of a [Data Hub](https://github.com/datasnack/datahub) instance and a Chat-Bot powered by an LLM for interaction.
@@ -10,7 +8,7 @@ The Data Hub is a geographic information system (GIS) featuring a data fusion en
 
 ## Required Software
 
-It is required to have Git, Docker, Python, an Environment Manager for Python (the documentation follows anaconda), Ollama for managing different models, and PostGIS for interfacing Datahub's provided Data
+It is required to have Git, Docker and Python 3.13
 
 ## Setup and Installation
 
@@ -60,20 +58,7 @@ with the following commands:
     $ docker compose exec ollama ollama pull deepseek-r1:8b
     $ docker compose exec ollama ollama pull gemma2:9b
 
-### [dev] Creating a Virtual Environment
-
-This documentation uses Anaconda Distribution as Python Environment Manager. You can use any environment manager you like
-
-For download go to [Anaconda Download Page](https://www.anaconda.com/download/success) and download for your operating system.
-
-After the installation is complete, go to the repository location and open a terminal in the root directory.
-
-Create a new virtual environment wit the following command : `conda create -n <name of your virtual environment> python=3.9.13`
-
-After that you can activate the virtual environment with: `conda activate <name of your virtual environment>`,
-And deactivate with : `conda deactivate <name of your virtual environment>`
-
-### [dev] Creating a Django-Superuser
+### Creating a Django-Superuser (optional)
 
 Run the following command to create a new user with which you can log in into the backend ([http://localhost:8000/admin](http://localhost:8000/)):
 
@@ -129,10 +114,6 @@ After that your data descriptions should look something like this :
 
 ---
 
-### Implementing Local Changes and Adding other Extensions
-
-TBD
-
 ## Architechture and Design
 
 We decided to seperate our components by responsibility, each component is simultaneosly their own docker container.
@@ -146,8 +127,6 @@ Here, roles and responsibilities of each component:
 -   **Datahub-AI:** Main Component that is developed by us. Manages the AI and the active tables as well as offers a REST-like API to communicate with AI and handle the table descriptions.
 
 ![architechture picture](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/uml.svg)
-
-### Key Decisions
 
 ### Choosing a Large Language Model
 
