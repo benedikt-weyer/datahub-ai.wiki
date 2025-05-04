@@ -119,7 +119,7 @@ After that your data descriptions should look something like this :
 We decided to seperate our components by responsibility, each component is simultaneosly their own docker container.
 
 The RAG-Pipeline is designed as following:
-![active tables](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/Custom_RAG_Architecture_v2.drawio.png)
+![RAG Pipeline](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/Custom_RAG_Architecture_v2.drawio.png)
 
 Here, roles and responsibilities of each component:
 
