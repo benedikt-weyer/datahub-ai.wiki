@@ -39,7 +39,7 @@ Run the following command from the root of the repository:
 
     $ docker compose exec datahub python manage.py restore ./data/<downloaded *.dump file>
 
-### [dev] Installing Ollama
+### [Installing Ollama
 
 Go to [Ollama Website](https://ollama.com/download) and download for your operating system.
 
@@ -87,7 +87,7 @@ After the process is complete you can now use the AI Chat in the Datahub interfa
 
 The interface is avaliable under [AI Chat](http://localhost:8000/ai-chat).
 
-![ai chat](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/ai_chat.png)
+![ai chat](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/ai_chat.png)
 
 You can enter your prompt into the text box and send it to the AI and get information about the data.
 
@@ -95,6 +95,9 @@ You can enter your prompt into the text box and send it to the AI and get inform
 ## Architechture and Design
 
 We decided to seperate our components by responsibility, each component is simultaneosly their own docker container.
+
+The RAG-Pipeline is designed as following:
+![RAG Pipeline](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/Custom_RAG_Architecture_v2.drawio.png)
 
 Here, roles and responsibilities of each component:
 
@@ -104,7 +107,7 @@ Here, roles and responsibilities of each component:
 -   **Ollama:** Hosts the LLM's (Large Language Models) and their embeddings.
 -   **Datahub-AI:** Main Component that is developed by us. Manages the AI and the active tables as well as offers a REST-like API to communicate with AI and handle the table descriptions.
 
-![architechture picture](https://github.com/benedikt-weyer/datahub-ai/blob/main/doc/pictures/uml.svg)
+![architechture picture](https://github.com/benedikt-weyer/datahub-ai/blob/docs/doc/pictures/uml.svg)
 
 
 ### Choosing a Large Language Model
